@@ -1,6 +1,6 @@
 # TechBit Code Review Assistant
 AI-powered Python code analysis with LangSmith Observability  
-**Module 09 — AI Agent Observability and AgentOPs**
+** AI Agent Observability and AgentOPs**
 
 ---
 
